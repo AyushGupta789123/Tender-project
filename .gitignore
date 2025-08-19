@@ -1,0 +1,10 @@
+# Node modules
+UI/node_modules
+API/node_modules
+
+# Environment files
+frontend/.env
+backend/.env
+
+# Logs
+*.log
